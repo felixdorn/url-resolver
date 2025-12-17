@@ -23,7 +23,7 @@
         "friendsofphp/php-cs-fixer": "^3",
         "orchestra/testbench": "^v6.25|^7.7",
         "pestphp/pest": "^1.0.5",
-        "phpstan/phpstan": "^1",
+        "phpstan/phpstan": "^2",
         "symfony/var-dumper": "^5|^6.1"
     },
     "autoload": {
